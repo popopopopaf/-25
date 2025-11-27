@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">pr25</string>
+    <string name="мое">Мое приложение с камерой</string>
+    <string name="открыть">Открыть галерею</string>
+    <string name="фото">Сделать фото</string>
+    <string name="превью">Превью фото</string>
+</resources>
